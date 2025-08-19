@@ -1,0 +1,24 @@
+///////////////////////
+Date-19/08/2025
+
+1.created Vnet1 and two subnet
+2.created two vm in same subnet
+3.we tried to connect two each other,and connect with different private IP.
+4.we created vnet2 and a subnet and add onother vm2 that network.
+5.we tried to connect with same private ip with difffrent network ,(connected but this is wrong)=
+
+
+{Ping actually ek hi VM ko ho raha hai (loopback case)
+
+
+Agar dono VM ka same 
+private IP hai, aur tumne ping test ek hi VM se kiya, to ho sakta hai tum apne aapko hi ping kar rahe ho.
+
+👉 Check karo:
+
+Tumne ping kaunsi machine se kiya?
+
+Aur IP kis VM ka daala?}
+
+6.we conneted vm using SSH Key.
+7.we changed the ip of second vm ,then tried to connet and successfully connnected.  
